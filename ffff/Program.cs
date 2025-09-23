@@ -1,4 +1,4 @@
-//Уровень А:Базовый,Первое
+////РЈСЂРѕРІРµРЅСЊ Рђ:Р‘Р°Р·РѕРІС‹Р№,РџРµСЂРІРѕРµ
 using System;
 using System.Windows.Forms;
 
@@ -10,19 +10,19 @@ namespace WindowsFormsApp
 
         public MainForm()
         {
-            // Создание кнопки
+            // РЎРѕР·РґР°РЅРёРµ РєРЅРѕРїРєРё
             button = new Button();
-            button.Text = "Нажми меня";
+            button.Text = "РќР°Р¶РјРё РјРµРЅСЏ";
             button.Size = new System.Drawing.Size(120, 40);
             button.Location = new System.Drawing.Point(50, 50);
 
-            // Обработчик события клика
+            // РћР±СЂР°Р±РѕС‚С‡РёРє СЃРѕР±С‹С‚РёСЏ РєР»РёРєР°
             button.Click += (sender, e) =>
             {
-                MessageBox.Show("Привет, мир!");
+                MessageBox.Show("РџСЂРёРІРµС‚, РјРёСЂ!");
             };
 
-            // Добавляем кнопку на форму
+            // Р”РѕР±Р°РІР»СЏРµРј РєРЅРѕРїРєСѓ РЅР° С„РѕСЂРјСѓ
             Controls.Add(button);
         }
 
@@ -38,7 +38,7 @@ namespace WindowsFormsApp
 
 
 
-//Уровень Б:Средний,Первое
+//РЈСЂРѕРІРµРЅСЊ Р‘:РЎСЂРµРґРЅРёР№,РџРµСЂРІРѕРµ
 using System;
 using System.Windows.Forms;
 
@@ -54,17 +54,17 @@ namespace WindowsFormsApp
 
         public CalculatorForm()
         {
-            // Поле ввода 1
+            //  РџРѕР»Рµ РІРІРѕРґР° 1
             textBox1 = new TextBox();
             textBox1.Location = new System.Drawing.Point(20, 20);
             textBox1.Width = 100;
 
-            // Поле ввода 2
+            // РџРѕР»Рµ РІРІРѕРґР° 2
             textBox2 = new TextBox();
             textBox2.Location = new System.Drawing.Point(140, 20);
             textBox2.Width = 100;
 
-            // Кнопка сложения
+            // РљРЅРѕРїРєР° СЃР»РѕР¶РµРЅРёСЏ
             buttonAdd = new Button();
             buttonAdd.Text = "+";
             buttonAdd.Location = new System.Drawing.Point(20, 60);
@@ -72,15 +72,15 @@ namespace WindowsFormsApp
             {
                 if (double.TryParse(textBox1.Text, out double a) && double.TryParse(textBox2.Text, out double b))
                 {
-                    resultLabel.Text = "Результат: " + (a + b);
+                    resultLabel.Text = "Р РµР·СѓР»СЊС‚Р°С‚: " + (a + b);
                 }
                 else
                 {
-                    MessageBox.Show("Введите числа!");
+                    MessageBox.Show("Р’РІРµРґРёС‚Рµ С‡РёСЃР»Р°!");
                 }
             };
 
-            // Кнопка вычитания
+            // РљРЅРѕРїРєР° РІС‹С‡РёС‚Р°РЅРёСЏ
             buttonSub = new Button();
             buttonSub.Text = "-";
             buttonSub.Location = new System.Drawing.Point(100, 60);
@@ -88,21 +88,21 @@ namespace WindowsFormsApp
             {
                 if (double.TryParse(textBox1.Text, out double a) && double.TryParse(textBox2.Text, out double b))
                 {
-                    resultLabel.Text = "Результат: " + (a - b);
+                    resultLabel.Text = "ГђГҐГ§ГіГ«ГјГІГ ГІ: " + (a - b);
                 }
                 else
                 {
-                    MessageBox.Show("Введите числа!");
+                    MessageBox.Show("Г‚ГўГҐГ¤ГЁГІГҐ Г·ГЁГ±Г«Г !");
                 }
             };
 
-            // Метка для результата
+            // РњРµС‚РєР° РґР»СЏ СЂРµР·СѓР»СЊС‚Р°С‚Р°
             resultLabel = new Label();
-            resultLabel.Text = "Результат:";
+            resultLabel.Text = "Р РµР·СѓР»СЊС‚Р°С‚:";
             resultLabel.Location = new System.Drawing.Point(20, 100);
             resultLabel.AutoSize = true;
 
-            // Добавляем элементы на форму
+            // Р”РѕР±Р°РІР»СЏРµРј СЌР»РµРјРµРЅС‚С‹ РЅР° С„РѕСЂРјСѓ
             Controls.Add(textBox1);
             Controls.Add(textBox2);
             Controls.Add(buttonAdd);
@@ -121,7 +121,7 @@ namespace WindowsFormsApp
 
 
 
-//Уровень В:Продвинутый,пяттое
+//РЈСЂРѕРІРµРЅСЊ Р’:РџСЂРѕРґРІРёРЅСѓС‚С‹Р№,РїСЏС‚С‚РѕРµ
 using System;
 using System.Windows.Forms;
 
@@ -138,26 +138,26 @@ namespace WindowsFormsApp
         public GuessForm()
         {
             rnd = new Random();
-            secretNumber = rnd.Next(1, 101); // число от 1 до 100
+            secretNumber = rnd.Next(1, 101); // С‡РёСЃР»Рѕ РѕС‚ 1 РґРѕ 100
 
-            // Поле ввода
+            // РџРѕР»Рµ РІРІРѕРґР°
             inputBox = new TextBox();
             inputBox.Location = new System.Drawing.Point(20, 20);
             inputBox.Width = 100;
 
-            // Кнопка "Угадать"
+            // РљРЅРѕРїРєР° "РЈРіР°РґР°С‚СЊ"
             guessButton = new Button();
-            guessButton.Text = "Угадать";
+            guessButton.Text = "РЈРіР°РґР°С‚СЊ";
             guessButton.Location = new System.Drawing.Point(140, 20);
             guessButton.Click += GuessButton_Click;
 
-            // Метка результата
+            // РњРµС‚РєР° СЂРµР·СѓР»СЊС‚Р°С‚Р°
             resultLabel = new Label();
-            resultLabel.Text = "Я загадал число от 1 до 100.";
+            resultLabel.Text = "РЇ Р·Р°РіР°РґР°Р» С‡РёСЃР»Рѕ РѕС‚ 1 РґРѕ 100.";
             resultLabel.Location = new System.Drawing.Point(20, 60);
             resultLabel.AutoSize = true;
 
-            // Добавляем элементы на форму
+            // Р”РѕР±Р°РІР»СЏРµРј СЌР»РµРјРµРЅС‚С‹ РЅР° С„РѕСЂРјСѓ
             Controls.Add(inputBox);
             Controls.Add(guessButton);
             Controls.Add(resultLabel);
@@ -169,22 +169,22 @@ namespace WindowsFormsApp
             {
                 if (userNumber < secretNumber)
                 {
-                    resultLabel.Text = "Моё число больше!";
+                    resultLabel.Text = "РњРѕС‘ С‡РёСЃР»Рѕ Р±РѕР»СЊС€Рµ!";
                 }
                 else if (userNumber > secretNumber)
                 {
-                    resultLabel.Text = "Моё число меньше!";
+                    resultLabel.Text = "РњРѕС‘ С‡РёСЃР»Рѕ РјРµРЅСЊС€Рµ!";
                 }
                 else
                 {
-                    MessageBox.Show("Поздравляю! Ты угадал число!");
-                    secretNumber = rnd.Next(1, 101); // загадываем новое число
-                    resultLabel.Text = "Я загадал новое число от 1 до 100.";
+                    MessageBox.Show("РџРѕР·РґСЂР°РІР»СЏСЋ РўС‹ СѓРіР°РґР°Р» С‡РёСЃР»Рѕ");
+                    secretNumber = rnd.Next(1, 101); // Р·Р°РіР°РґС‹РІР°РµРј РЅРѕРІРѕРµ С‡РёСЃР»Рѕ
+                    resultLabel.Text = "РЇ Р·Р°РіР°РґР°Р» РЅРѕРІРѕРµ С‡РёСЃР»Рѕ РѕС‚ 1 РґРѕ 100.";
                 }
             }
             else
             {
-                MessageBox.Show("Введите целое число!");
+                MessageBox.Show("Р’РІРµРґРёС‚Рµ С†РµР»РѕРµ С‡РёСЃР»Рѕ!");
             }
         }
 
